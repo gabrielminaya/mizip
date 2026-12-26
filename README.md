@@ -30,3 +30,7 @@ tests/run.sh
 ## Requisitos
 
 - macOS 14 o posterior (Apple Silicon)
+
+## Licencia
+
+El código de MiZip es MIT, ver [LICENSE](LICENSE). El binario `vendor/7zz` es de 7-Zip y tiene su propia licencia (LGPL, BSD y restricción unRAR), ver [vendor/License.txt](vendor/License.txt).
